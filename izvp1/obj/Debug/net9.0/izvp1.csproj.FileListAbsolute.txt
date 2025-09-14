@@ -1,0 +1,14 @@
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/bin/Debug/net9.0/izvp1
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/bin/Debug/net9.0/izvp1.deps.json
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/bin/Debug/net9.0/izvp1.runtimeconfig.json
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/bin/Debug/net9.0/izvp1.dll
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/bin/Debug/net9.0/izvp1.pdb
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.AssemblyInfoInputs.cache
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.AssemblyInfo.cs
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.csproj.CoreCompileInputs.cache
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.dll
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/refint/izvp1.dll
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.pdb
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.genruntimeconfig.cache
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/ref/izvp1.dll
