@@ -1,43 +1,59 @@
 ﻿using System;
+using System.Collections.Generic;
+
+struct Car
+{
+    public string Brand;
+    public string Model;
+    public int Year;
+
+    public Car(string brand, string model, int year)
+    {
+        Brand = brand;
+        Model = model;
+        Year = year;
+    }
+
+    public void PrintInfo()
+    {
+        Console.WriteLine($"{Brand} {Model}, {Year} р.");
+    }
+}
 
 class Program
 {
     static void Main()
     {
-        // Просимо користувача ввести кількість елементів
-        Console.Write("Введіть кількість елементів у масиві: ");
-        int n = int.Parse(Console.ReadLine());
-        // Створюємо масив заданого розміру
-        int[] arr = new int[n];
-        // Заповнюємо масив з клавіатури
-        Console.WriteLine("Введіть елементи масиву:");
-        for (int i = 0; i < n; i++)
-        {
-            Console.Write($"Елемент {i + 1}: ");
-            arr[i] = int.Parse(Console.ReadLine());
-        }
-        // Логічна змінна для перевірки, чи масив зростає
-        bool isIncreasing = true;
+        // Створюємо список автомобілів
+        List<Car> cars = new List<Car>();
 
-        // Перевіряємо кожну пару сусідніх елементів
-        for (int i = 0; i < n - 1; i++)
+        // Додаємо автомобілі до списку
+        cars.Add(new Car("Toyota", "Camry", 2020));
+        cars.Add(new Car("BMW", "X5", 2018));
+        cars.Add(new Car("Tesla", "Model 3", 2023));
+
+        // Виводимо інформацію про всі авто
+        Console.WriteLine("Список автомобілів:");
+        foreach (var car in cars)
         {
-            // Якщо наступний елемент не більший за поточний — послідовність не зростає
-            if (arr[i] >= arr[i + 1])
-            {
-                isIncreasing = false;
-                break; // можна зупинити перевірку далі
-            }
+            car.PrintInfo();
         }
 
-        // Виводимо результат
-        if (isIncreasing)
+        // Приклад взаємодії з користувачем (опціонально)
+        Console.WriteLine("\nДодайте своє авто:");
+        Console.Write("Марка: ");
+        string brand = Console.ReadLine();
+        Console.Write("Модель: ");
+        string model = Console.ReadLine();
+        Console.Write("Рік випуску: ");
+        int year = int.Parse(Console.ReadLine());
+
+        cars.Add(new Car(brand, model, year));
+
+        Console.WriteLine("\nОновлений список автомобілів:");
+        foreach (var car in cars)
         {
-            Console.WriteLine("Масив є строго зростаючою послідовністю.");
-        }
-        else
-        {
-            Console.WriteLine("Масив НЕ є строго зростаючою послідовністю.");
+            car.PrintInfo();
         }
     }
 }

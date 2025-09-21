@@ -12,3 +12,4 @@
 /Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.pdb
 /Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.genruntimeconfig.cache
 /Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/ref/izvp1.dll
+/Users/daniilbologan/RiderProjects/izvp1/izvp1/obj/Debug/net9.0/izvp1.sourcelink.json
